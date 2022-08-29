@@ -1,6 +1,6 @@
 # Why?
 
-For example, if you do not want to display everything, only a part or even if your class has an __init__ which has attributes to enter.
+For example, if you do not want to display everything, only a part or even if your class has an `__init__` which has attributes to enter.
 
 # How
 
